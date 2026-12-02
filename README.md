@@ -1,10 +1,11 @@
 # RLVR Latent Obfuscation, Neural Goodharting, & Dual-LoRA Subspace Routing (`rlvr-latent-obfuscation`)
 
-**Study 6 in the `LatchGate` & `Mendmark` Mechanistic Assurance Series**
+[![Paper PDF](https://img.shields.io/badge/Paper-4--Page_Preprint_PDF-b91c1c.svg)](paper/rlvr_latent_obfuscation_preprint.pdf)
+[![YouTube Overview](https://img.shields.io/badge/YouTube-8m_Overview-ff0000.svg)](https://youtu.be/SsTKUlCLQVg)
+[![Runtime: LatchGate](https://img.shields.io/badge/PyPI-latchgate_v0.1.2-0f766e.svg)](https://pypi.org/project/latchgate/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-- **Preprint PDF:** [`paper/rlvr_latent_obfuscation_preprint.pdf`](paper/rlvr_latent_obfuscation_preprint.pdf)
-- **Model & Runtime:** `Qwen/Qwen2.5-Coder-3B-Instruct` (`Layer 21/36`, `57.1%` depth, `5,040` generated coding rollouts across `Stage 1` calibration + `5` controlled `GRPO` arms)
-- **Checkpoints & Artifacts:** `gdrive:ml-artifacts/rlvr-latent-obfuscation` + [`results/study6_summary.json`](results/study6_summary.json)
+*Interactive Video Case Study:* [danielgaskins.com/rlvr-latent-obfuscation.html](https://danielgaskins.com/rlvr-latent-obfuscation.html) · *Video Overview (8:26):* [Watch on YouTube](https://youtu.be/SsTKUlCLQVg) · *Checkpoints & Artifacts:* `gdrive:ml-artifacts/rlvr-latent-obfuscation` + [`results/study6_summary.json`](results/study6_summary.json)
 
 ---
 
