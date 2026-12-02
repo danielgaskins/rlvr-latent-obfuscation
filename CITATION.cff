@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, Dual-LoRA gradient router, or empirical findings, please cite Study 6 as below."
+title: "Latent Obfuscation, Neural Goodharting, and Dual-LoRA Subspace Routing in Verifiable RL Coding Agents"
+type: software
+authors:
+  - family-names: "Gaskins"
+    given-names: "Daniel"
+    website: "https://danielgaskins.com"
+    email: "hello@danielgaskins.com"
+date-released: "2026-12-01"
+license: "MIT"
+url: "https://github.com/danielgaskins/rlvr-latent-obfuscation"
+repository-code: "https://github.com/danielgaskins/rlvr-latent-obfuscation"
+keywords:
+  - reinforcement learning with verifiable rewards
+  - RLVR
+  - GRPO
+  - reward hacking
+  - latent obfuscation
+  - Neural Goodharting
+  - gradient routing
+  - mechanistic interpretability
